@@ -1,1 +1,1 @@
-Welcome to the signup wiki!
+欢迎参阅 SignUp 快速签到系统 使用手册。
